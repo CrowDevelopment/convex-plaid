@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/EricJamesCrow/convex-plaid.git"
+    "url": "https://github.com/CrowDevelopment/convex-plaid.git"
   },
   "publishConfig": {
     "access": "public"
